@@ -60,16 +60,15 @@ We're trying out a speaker series for the Software Development program, ask if y
 - **Course organization**: Assignment templates (anything for github classroom), semester example repos/workbooks, and student assignments. Essentially anything that students need to see or use.
 - **This organization**: Course Development, resources (the github "primary course repo" see [contributor guide](https://github.com/SDEV-NAIT/class-instructor-contributor-guide)), solutions. Essentialy anything that is only for instructors or contributors to the course.
 
-## Classier (in beta), Github Classroom (deprecated) and Organization Usage Tutorials
+## Classier, Github Classroom (deprecated) and Github Assignment Sharing Tools and Tutorials
 
-#### Classier (in beta)
+#### Classier
 
-- [Classier Introduction session](https://youtu.be/Vyr01bxy7sw)
-  - This is the introduction session for classier which is a github replacement tool.
+- Get invited to the platform by messaging an instructor on the classier platform.
+- Training videos for classier can be found here: [Classier Training Videos](https://www.youtube.com/playlist?list=PLE1O5sygOjEc)
+- [Recording to kickoff meeting and demo](https://naitca-my.sharepoint.com/personal/lschmidt_nait_ca/_layouts/15/stream.aspx?id=%2Fpersonal%2Flschmidt%5Fnait%5Fca%2FDocuments%2FRecordings%2FIntroduction%20to%20Classier%2D20261211%5F115851%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E359c3789%2Daed8%2D4104%2Dbd5e%2D757b50d3e930&ga=1) (please message Tom Maurer, Jared Karpiak or Daniel Mouris on teams for access to this recording if you don't have access to the sharepoint link)
 
-#### Github Assignment Options
-- Until Classier is ready for list, use [these options](https://github.com/SDEV-NAIT/github-assignments) to manage Github assignments.
-
+#### Github Assignment Options (deprecated)
 #### Github Classroom (deprecated)
 
 
